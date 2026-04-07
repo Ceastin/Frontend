@@ -1,41 +1,22 @@
-<<<<<<< HEAD
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🗓 Interactive Wall Calendar - Frontend Challenge
 
-## Getting Started
+A beautifully polished, physical-aesthetic calendar component built with Next.js, React, and TailwindCSS. 
 
-First, run the development server:
+🚀 **[View the Live Demo here](YOUR_VERCEL_URL)**
+🎥 **[Watch the Loom walkthrough here](YOUR_VIDEO_URL)**
+
+## 🎨 Features & Technical Choices
+- **Zero Absolute Magic Numbers**: Implemented with fluid grid shapes rather than brittle pixel constraints.
+- **Bi-Directional Range Selection**: Logic uses custom hooks (`useDateRange`) enabling seamless dragging backward or forwards in time.
+- **Enterprise-Grade Architecture**: Logic is cleanly extracted out into custom React Hooks for single responsibility rendering, separated cleanly from view-layer components (`DateCellGridPoint`, `MeticulousNotebookLines`).
+- **Tactile UI Sensibility**: Highly-customised raw CSS linear gradients form photorealistic metallic binding coils overlapping cleanly separated SVG geometry matching physical product. Local storage seamlessly hooks to general journaling spaces.
+
+## 💻 Running Locally
+
+Clone the repository and jump right into the calendar flow:
 
 ```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-=======
-# Frontend
-The frontend part of the calendar to beautifly exemplfy the frontpage.
->>>>>>> 317f712dc974f59bc06cfa517dd7927883aa610e
