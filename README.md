@@ -2,8 +2,8 @@
 
 A beautifully polished, physical-aesthetic calendar component built with Next.js, React, and TailwindCSS. 
 
-🚀 **[View the Live Demo here](YOUR_VERCEL_URL)**
-🎥 **[Watch the Loom walkthrough here](YOUR_VIDEO_URL)**
+🚀 **[View the Live Demo here](https://frontend-ofg3.vercel.app/)**
+🎥 **[Watch the Loom walkthrough here](https://drive.google.com/file/d/1lpBKAUqdxTRJ--hro9vqP0mmJMjCC6SD/view?usp=sharing)**
 
 ## 🎨 Features & Technical Choices
 - **Zero Absolute Magic Numbers**: Implemented with fluid grid shapes rather than brittle pixel constraints.
